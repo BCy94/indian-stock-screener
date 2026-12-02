@@ -1,15 +1,15 @@
 {
-  "data_as_of": "2026-11-30",
-  "data_as_of_display": "30 November 2026",
-  "updated_at_ist": "2026-12-01T12:36:29+05:30",
-  "updated_at_display": "01 Dec 2026, 12:36:29 PM IST",
+  "data_as_of": "2026-12-02",
+  "data_as_of_display": "02 December 2026",
+  "updated_at_ist": "2026-12-02T18:05:53+05:30",
+  "updated_at_display": "02 Dec 2026, 06:05:53 PM IST",
   "total_watchlist_symbols": 2234,
   "matched_symbols": 2225,
   "unmatched_symbols": 9,
   "match_coverage_pct": 99.6,
   "unmatched_sample": [
     "SHUKRAPHAR",
-    "AAKAAR",
+    "DURLAX",
     "NOVARTIND",
     "DRAGARWQ",
     "WARDINMOBI",
@@ -19,7 +19,7 @@
     "VIRAT"
   ],
   "source_report": "Full Bhavcopy and Security Deliverable data",
-  "source_url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv",
+  "source_url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_02122026.csv",
   "status": "ok",
   "series_policy": "Prefer EQ; use an available alternate series only if EQ is absent.",
   "metrics": {
